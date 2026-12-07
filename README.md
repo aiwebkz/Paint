@@ -15,6 +15,10 @@
   <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
 </p>
 
+<p align="center">
+  <a href="README.en.md">English</a> · <b>Русский</b>
+</p>
+
 ## Возможности
 
 **Инструменты**
